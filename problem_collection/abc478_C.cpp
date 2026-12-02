@@ -10,6 +10,14 @@ using namespace std;
 typedef long long ll;
 
 int main(){
+    ll n, k;
+    cin >> n >> k;
+    vector<ll> A(n);
+    for(int i = 0; i < n; i++){
+        ll value;
+        cin >> value;
+        A[i] = value;
+    }
     
     exit(0);
 }
